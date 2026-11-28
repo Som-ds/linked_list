@@ -1,0 +1,16 @@
+# Personal / large documents
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*:Zone.Identifier
+
+# Build outputs
+*.i
+*.o
+*.out
+reverse_linked_list/reverse_linked_list
+reverse_linked_list/reverse_linked_list_modern
+reverse_linked_list/reverse_sublist
+reverse_linked_list/reverse_sublist_cpp26
+reverse_linked_list/reverse_sublist_dummy
